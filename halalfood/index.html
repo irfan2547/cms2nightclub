@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>My Restaurants</title>
+  <style>
+    body { font-family: sans-serif; padding: 2rem; background: #f5f5f5; }
+    .card { background: white; padding: 1.5rem; border-radius: 8px; margin-bottom: 1rem; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+    h2 { margin-top: 0; color: #333; }
+  </style>
+</head>
+<body>
+  <h1>รายการร้านอาหาร</h1>
+  <div id="list">กำลังโหลดข้อมูล...</div>
+
+  <script>
+    fetch('http://localhost:1337/api/restaurants')
+      .then(res => res.json())
+      .then(result => {
+        const list = document.getElementById('list');
+        list.innerHTML = '';
+
+        result.data.forEach(item => {
+          // ดึงข้อความจาก Rich Text (Blocks) ของ Strapi 5
+          const desc = item.Description
+            ?.map(block => block.children?.map(c => c.text).join(''))
+            .join('<br>') || '';
+
+          list.innerHTML += `
+            <div class="card">
+              <h2>${item.name}</h2>
+              <p>${desc}</p>
+            </div>
+          `;
+        });
+      })
+      .catch(err => {
+        document.getElementById('list').innerHTML = 'ดึงข้อมูลไม่สำเร็จ: ' + err.message;
+      });
+  </script>
+</body>
+</html>
