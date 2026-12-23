@@ -1,0 +1,20 @@
+{
+  "Plugin.name": "Deploy",
+  "Homepage.title": "Deploy ด้วย Strapi Cloud",
+  "Homepage.subTitle": "โฮสต์โปรเจกต์ Strapi ของคุณบนแพลตฟอร์มคลาวด์ที่มีการจัดการ พร้อมการ Deploy อัตโนมัติและ CDN ทั่วโลก",
+  "Homepage.features.cdn": "CDN ทั่วโลก",
+  "Homepage.features.pushToDeploy": "Push เพื่อ Deploy",
+  "Homepage.features.customDomain": "โดเมนที่กำหนดเอง",
+  "Homepage.deploy.title": "เลือกวิธีการ Deploy ที่คุณต้องการ",
+  "Homepage.deploy.ariaLabel": "ตัวเลือกการ Deploy",
+  "Homepage.deploy.git.badge": "แนะนำ",
+  "Homepage.deploy.git.title": "Deploy ไปยัง Strapi Cloud",
+  "Homepage.deploy.git.subTitle": "Deploy โปรเจกต์ GitHub หรือ GitLab โดยตรงภายใน Strapi Cloud",
+  "Homepage.deploy.git.button": "Deploy ไปยัง Strapi Cloud",
+  "Homepage.deploy.cli.title": "Deploy ผ่าน CLI",
+  "Homepage.deploy.cli.subTitle": "ใช้คอมมานด์ไลน์เพื่อเชื่อมโยงโปรเจกต์ของคุณกับโปรเจกต์ Strapi Cloud ที่มีอยู่ และ Deploy การเปลี่ยนแปลงโดยตรงจาก CLI",
+  "Homepage.deploy.cli.ariaLabel": "ตัวจัดการแพ็กเกจ",
+  "Homepage.deploy.cli.copy": "คัดลอก",
+  "Homepage.deploy.cli.copySuccess": "คัดลอกคำสั่งไปยังคลิปบอร์ดแล้ว",
+  "Homepage.deploy.documentation": "พบปัญหา? ดูเอกสารประกอบของเรา"
+}
